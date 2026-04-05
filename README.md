@@ -108,7 +108,7 @@ Contributions are very welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for full 
 
 **Quick start:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/csspy.git
+git clone https://github.com/saket-khare/csspy.git
 cd csspy
 # make your changes to content.js or manifest.json
 # reload the extension in chrome://extensions
@@ -127,5 +127,5 @@ Some ideas for future modes/features that would be great contributions:
 
 ## License
 
-MIT © [Your Name](https://github.com/YOUR_USERNAME)
+MIT © [Saket Khare](https://github.com/saket-khare)
 See [LICENSE](LICENSE) for full text.
