@@ -65,7 +65,7 @@ CSSpy is not on the Chrome Web Store. You load it directly from source in under 
 
 **Option A — Clone**
 ```bash
-git clone https://github.com/YOUR_USERNAME/csspy.git
+git clone https://github.com/saket-khare/spacing-inspector
 ```
 
 **Option B — Download ZIP**
