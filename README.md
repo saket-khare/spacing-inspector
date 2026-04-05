@@ -6,12 +6,24 @@ CSSpy is a free, open-source Chrome extension built for frontend developers, QC 
 
 ---
 
-## Demo
+## Screenshots
 
 > Press `Shift+S` on any page to activate.
 
-![CSSpy in action](https://user-images.githubusercontent.com/placeholder/csspy-demo.gif)
-<!-- Replace with a real GIF/screenshot once captured -->
+### Spacing Mode
+Measure margin, padding, and gap with color-coded brackets directly on the page.
+
+![Spacing mode](spacing.png)
+
+### Typography Mode
+Inspect font family, size, weight, line-height, letter-spacing, color, and alignment.
+
+![Typography mode](typography.png)
+
+### Colors Mode
+See background, text, and border colors as hex values with a WCAG contrast ratio badge.
+
+![Colors mode](colors.png)
 
 ---
 
