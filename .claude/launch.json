@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "icons-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "3977", "."],
+      "port": 3977
+    }
+  ]
+}

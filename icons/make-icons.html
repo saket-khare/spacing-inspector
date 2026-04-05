@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<!--
+  Open this file in a browser to auto-generate icon16.png, icon48.png, icon128.png
+  Save those 3 files into this /icons/ folder, then reload the extension.
+-->
+<body style="background:#0f172a;display:flex;gap:16px;padding:24px;align-items:flex-end">
+<script>
+const sizes = [128, 48, 16];
+
+sizes.forEach(size => {
+  const canvas = document.createElement('canvas');
+  canvas.width = canvas.height = size;
+  document.body.appendChild(canvas);
+
+  const ctx = canvas.getContext('2d');
+  const s = size;
+
+  // ── background ──
+  ctx.fillStyle = '#0f172a';
+  ctx.beginPath();
+  if (ctx.roundRect) {
+    ctx.roundRect(0, 0, s, s, s * 0.22);
+  } else {
+    ctx.rect(0, 0, s, s);
+  }
+  ctx.fill();
+
+  const lw  = Math.max(1.2, s * 0.075);
+  const pad = s * 0.18;
+  const mid = s / 2;
+  const tick = s * 0.18;
+
+  // ── horizontal bracket (orange) ──
+  ctx.strokeStyle = '#f97316';
+  ctx.lineWidth   = lw;
+  ctx.lineCap     = 'round';
+
+  // center line
+  ctx.beginPath();
+  ctx.moveTo(pad, mid);
+  ctx.lineTo(s - pad, mid);
+  ctx.stroke();
+
+  // left tick
+  ctx.beginPath();
+  ctx.moveTo(pad, mid - tick);
+  ctx.lineTo(pad, mid + tick);
+  ctx.stroke();
+
+  // right tick
+  ctx.beginPath();
+  ctx.moveTo(s - pad, mid - tick);
+  ctx.lineTo(s - pad, mid + tick);
+  ctx.stroke();
+
+  // ── inner element square (green) ──
+  ctx.strokeStyle = '#22c55e';
+  ctx.lineWidth   = Math.max(1, lw * 0.75);
+  const sq = s * 0.26;
+  ctx.strokeRect(mid - sq / 2, mid - sq / 2, sq, sq);
+
+  // ── auto download ──
+  const link = document.createElement('a');
+  link.download = `icon${size}.png`;
+  link.href = canvas.toDataURL('image/png');
+  link.style.cssText = 'color:#94a3b8;font:11px system-ui;display:block;text-align:center;margin-top:8px';
+  link.textContent = `icon${size}.png`;
+  canvas.insertAdjacentElement('afterend', link);
+  // uncomment below to auto-download:
+  // link.click();
+});
+</script>
+</body>
+</html>
